@@ -1,0 +1,137 @@
+{
+  "name": "Abhas",
+  "title": "Full-Stack Developer & UI/UX Enthusiast",
+  "bio": "I build fast, accessible, and visually refined web applications using Next.js, TypeScript, and modern backend architectures.",
+  "profileImage": "/api/media/6b1e39e9207f7cba3b1fb6f5",
+  "resumeUrl": "",
+  "email": "abhashpandey8960@gmail.com",
+  "github": "https://github.com/Abhash8960",
+  "linkedin": "https://www.linkedin.com/in/abhash-pandey-731066199/",
+  "twitter": "https://x.com/abhash_pandey95",
+  "skills": [
+    "React.js",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Bootstrap",
+    "shadcn/ui",
+    "Material UI",
+    "Redux Toolkit",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "MongoDB",
+    "Prisma",
+    "Stripe",
+    "Razorpay",
+    "Git",
+    "GitHub",
+    "Docker",
+    "AWS",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "image": "/api/media/6b1e3099548fc309ebbc6441",
+      "id": "proj-satashi",
+      "techStack": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "MongoDB"
+      ],
+      "createdAt": "2026-12-13T11:07:00.0090690+05:30",
+      "description": "Full-stack web platform built with modern React/Next.js architecture, responsive UI, and scalable backend services.",
+      "githubUrl": "",
+      "isMain": true,
+      "liveUrl": "https://satashi.in/",
+      "title": "Satashi"
+    },
+    {
+      "image": "/api/media/6b1e3099548fc309ebbc6442",
+      "id": "proj-scalefyn",
+      "techStack": [
+        "Next.js",
+        "Tailwind CSS",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "createdAt": "2026-12-13T11:07:00.0150331+05:30",
+      "description": "Business and growth platform featuring clean UI, fast performance, and modern full-stack integration.",
+      "githubUrl": "",
+      "isMain": false,
+      "liveUrl": "https://scalefyn.com/",
+      "title": "Scalefyn"
+    },
+    {
+      "image": "/api/media/6b1e309a548fc309ebbc6443",
+      "id": "proj-sofoup",
+      "techStack": [
+        "React",
+        "Express",
+        "MongoDB",
+        "Tailwind CSS"
+      ],
+      "createdAt": "2026-12-13T11:07:00.0150331+05:30",
+      "description": "Interactive web application for Sofopeers with streamlined workflows and responsive design.",
+      "githubUrl": "",
+      "isMain": false,
+      "liveUrl": "https://sofoup.sofopeers.com/",
+      "title": "Sofoup"
+    },
+    {
+      "image": "/api/media/6b1e309a548fc309ebbc6444",
+      "id": "proj-xpulse",
+      "techStack": [
+        "Next.js",
+        "React",
+        "AWS",
+        "Tailwind CSS"
+      ],
+      "createdAt": "2026-12-13T11:07:00.0150331+05:30",
+      "description": "Modern web platform engineered for speed, accessibility, and seamless user experience.",
+      "githubUrl": "",
+      "isMain": false,
+      "liveUrl": "https://www.xpulse.uk/",
+      "title": "Xpulse UK"
+    }
+  ],
+  "instagram": "https://www.instagram.com/abhash752/",
+  "facebook": "https://www.facebook.com/abhash.pandey.583",
+  "whatsapp": "https://wa.me/917565909169",
+  "profileImages": [
+    "/api/media/6b1e39e9207f7cba3b1fb6f5"
+  ],
+  "experiences": [
+    {
+      "id": "exp-vinove",
+      "role": "Software Developer",
+      "company": "Vinove Software & Services",
+      "period": "August 2024 - Present",
+      "description": "Software development and web application work.",
+      "type": "experience"
+    },
+    {
+      "id": "exp-developerz",
+      "role": "Software Developer",
+      "company": "Developerz",
+      "period": "April 2023 - March 2024",
+      "description": "Software development and web application work.",
+      "type": "experience"
+    },
+    {
+      "id": "exp-lbm",
+      "role": "Software Developer",
+      "company": "LBM Solutions",
+      "period": "June 2022 - March 2023",
+      "description": "Software development and web application work.",
+      "type": "experience"
+    }
+  ],
+  "logoUrl": "/api/media/6b1e4cc58c67e5b54c6fa2bf",
+  "faviconUrl": "/api/media/6b1e4cc98c67e5b54c6fa2c0"
+}
